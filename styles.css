@@ -170,12 +170,12 @@ tfoot td { font-size:clamp(1.05rem,2.5vw,1.55rem); }
     position:absolute;
     z-index:-2;
     left:50%;
-    bottom:-12%;
+    bottom:-10%;
     width:max(100%,850px);
     max-width:none;
-    height:90%;
+    height:96%;
     transform:translateX(-50%);
-    opacity:.78;
+    opacity:.86;
   }
   .loader-run { stroke-dasharray:1; animation:loader-route 1.04s .26s var(--ease) both; }
   .loader-scan {
