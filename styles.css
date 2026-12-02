@@ -219,3 +219,12 @@ tfoot td { font-size:clamp(1.05rem,2.5vw,1.55rem); }
 .early-offer-total span { display:block; margin-top:.3rem; font-size:.85rem; }
 @media(max-width:690px) { .early-offer { grid-template-columns:minmax(0,1fr); } .early-offer-total { text-align:left; } }
 @media print { .early-offer { background:white; color:#131c31; break-inside:avoid; } .early-offer p,.early-offer-total span { color:#131c31; } }
+
+.exchange-section { padding-bottom:clamp(3.5rem,7vw,6rem); margin-top:calc(-1 * clamp(1rem,3vw,2rem)); }
+.exchange-card { display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:center; gap:1rem 1.5rem; padding:clamp(1rem,3vw,1.8rem); border:1px solid var(--line); border-left:3px solid #547bde; border-radius:9px; background:#edf3ff; }
+.exchange-card h2 { font-size:clamp(1.3rem,2.4vw,1.85rem); line-height:1.15; margin-bottom:.3rem; }
+.exchange-card p,.exchange-card a,.exchange-quote span { color:#465b81; font-size:.9rem; }
+.exchange-quote { text-align:right; }
+.exchange-quote strong { display:block; color:#203e87; font-size:clamp(1.25rem,3.2vw,2.1rem); line-height:1.15; font-variant-numeric:tabular-nums; }
+.exchange-quote span { display:block; margin-top:.3rem; }
+@media(max-width:690px) { .exchange-card { grid-template-columns:minmax(0,1fr); } .exchange-quote { text-align:left; } }

@@ -23,3 +23,25 @@ function scheduleProgress() {
 window.addEventListener('scroll',scheduleProgress,{passive:true});
 window.addEventListener('resize',scheduleProgress);
 scheduleProgress();
+
+async function loadExchangeRate() {
+  const value = document.querySelector('#exchange-value');
+  const updated = document.querySelector('#exchange-time');
+  try {
+    const response = await fetch('https://dolarapi.com/v1/dolares/oficial',{signal:AbortSignal.timeout(6500)});
+    if (!response.ok) throw new Error('Cotización no disponible');
+    const rate = await response.json();
+    const date = new Date(rate.fechaActualizacion);
+    if (rate.moneda !== 'USD' || !Number.isFinite(rate.venta) || rate.venta <= 0 || !Number.isFinite(+date)) {
+      throw new Error('Cotización inválida');
+    }
+    const argentina = new Intl.DateTimeFormat('es-AR',{dateStyle:'short',timeStyle:'short',timeZone:'America/Argentina/Buenos_Aires'});
+    const amount = new Intl.NumberFormat('es-AR',{minimumFractionDigits:2,maximumFractionDigits:2});
+    value.textContent = 'ARS ' + amount.format(rate.venta);
+    updated.textContent = 'Última actualización: ' + argentina.format(date) + ' (Argentina)';
+  } catch {
+    value.textContent = 'Cotización no disponible';
+    updated.textContent = 'Consultá el valor en la fuente.';
+  }
+}
+loadExchangeRate();

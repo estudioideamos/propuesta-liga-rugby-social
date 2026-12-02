@@ -8,8 +8,8 @@
   <meta name="description" content="Propuesta técnica y económica para el Portal de Clubes de la Liga de Rugby Social.">
   <title>Propuesta · Portal de clubes | Liga de Rugby Social</title>
   <link rel="icon" href="./logo-lrs.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./styles.css?v=10">
-  <script type="module" src="./app.js"></script>
+  <link rel="stylesheet" href="./styles.css?v=11">
+  <script type="module" src="./app.js?v=11"></script>
 </head>
 <body>
   <div class="editorial-loader" aria-hidden="true">
@@ -120,7 +120,7 @@
     <section id="inversion" class="wrap section">
       <div class="section-intro reveal"><p class="kicker">Presupuesto</p><h2>Inversión y condiciones</h2><p>Valores expresados en dólares estadounidenses. El presupuesto tiene vigencia del <time datetime="2027-01-01">1 de enero de 2027</time> al <time datetime="2027-01-15">15 de enero de 2027</time>, inclusive.</p></div>
       <aside class="early-offer reveal" aria-labelledby="early-offer-title">
-        <div><h3 id="early-offer-title">25% de descuento por pago anticipado</h3><p>Disponible si se abona el total de la implementación antes del <time datetime="2026-12-10">10 de diciembre de 2026</time>.</p></div>
+        <div><h3 id="early-offer-title">25% de descuento por pago anticipado (hasta el 10 de diciembre)</h3><p>Disponible si se abona el total de la implementación hasta el <time datetime="2026-12-10">10 de diciembre de 2026</time>, inclusive.</p></div>
         <div class="early-offer-total"><strong>US$ 1.162,50</strong><span>Total con descuento · Ahorrás US$ 387,50</span></div>
       </aside>
       <div class="pricing-grid">
@@ -134,12 +134,18 @@
         </div>
         <aside class="terms reveal" aria-label="Condiciones comerciales">
           <h3>Forma de pago</h3><p>La puesta en marcha y las mejoras de gestión están incluidas en el total.</p>
-          <dl class="installments"><div><dt>40% al aprobar</dt><dd>US$ 620</dd></div><div><dt>40% al validar el portal</dt><dd>US$ 620</dd></div><div><dt>20% con la entrega</dt><dd>US$ 310</dd></div></dl>
+          <dl class="installments"><div><dt>Pago único · 100% por adelantado</dt><dd>US$ 1.550</dd></div><div><dt>Alternativa en dos pagos · recargo del 20%</dt><dd>US$ 1.860</dd></div></dl>
           <h3>Costos recurrentes</h3>
           <p><strong>Mantenimiento opcional · US$ 95/mes.</strong> Seguimiento de respaldos, actualizaciones técnicas y hasta una hora mensual de soporte operativo.</p>
           <p><strong>Alojamiento y almacenamiento · previsión de US$ 15–35/mes.</strong> Se contratan por separado y se confirman según proveedor y volumen. El registro y la renovación del dominio propio se cotizan aparte según la extensión elegida.</p>
           <p class="terms-note">Los impuestos aplicables se confirman al momento de facturar.</p>
         </aside>
+      </div>
+    </section>
+    <section class="wrap exchange-section" aria-labelledby="exchange-title">
+      <div class="exchange-card reveal">
+        <div><h2 id="exchange-title">Cotización del dólar</h2><p>Dólar oficial vendedor en Argentina. Referencia en pesos por US$ 1.</p><a href="https://dolarapi.com/docs/argentina/operations/get-dolar-oficial">Fuente: DolarApi · Ámbito Financiero</a></div>
+        <div class="exchange-quote" aria-live="polite"><strong id="exchange-value">Consultando…</strong><span id="exchange-time"></span></div>
       </div>
     </section>
   </main>
