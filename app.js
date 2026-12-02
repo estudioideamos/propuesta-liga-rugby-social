@@ -50,7 +50,11 @@ const menuToggle = document.querySelector('.menu-toggle');
 const proposalNav = document.querySelector('#proposal-nav');
 const compactMenu = matchMedia('(max-width: 530px)');
 function setMenu(open) {
-  menuToggle.setAttribute('aria-expanded',String(open));
+  const expanded = open && compactMenu.matches;
+  menuToggle.setAttribute('aria-expanded',String(expanded));
+  menuToggle.querySelector('span').textContent = expanded ? 'Cerrar' : 'Menú';
+  document.documentElement.classList.toggle('menu-open',expanded);
+  for (const section of document.querySelectorAll('main,.footer,.skip')) section.inert = expanded;
 }
 document.documentElement.classList.add('menu-ready');
 menuToggle.addEventListener('click',()=>setMenu(menuToggle.getAttribute('aria-expanded') !== 'true'));
