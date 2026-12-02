@@ -144,3 +144,8 @@ tfoot td { font-size:clamp(1.05rem,2.5vw,1.55rem); }
   .motion .reveal { opacity:1; transform:none; }
   .module,.terms,.timeline li { break-inside:avoid; box-shadow:none; }
 }
+
+.nav-arrow { display:block; flex:none; transition:transform .22s var(--ease); }
+.hero-link:hover .nav-arrow { transform:translateY(2px); }
+.back-to-top { display:inline-flex; align-items:center; gap:.4rem; }
+.back-to-top:hover .nav-arrow { transform:translateY(-2px); }
