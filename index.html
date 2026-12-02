@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#111a31">
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Propuesta técnica y económica para el Portal de Clubes de la Liga de Rugby Social.">
+  <title>Propuesta · Portal de clubes | Liga de Rugby Social</title>
+  <link rel="icon" href="./logo-lrs.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#contenido">Ir al contenido</a>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="brand" href="#inicio"><img src="./logo-lrs.svg" width="43" height="43" alt=""><span>Liga de Rugby Social</span></a>
+      <nav aria-label="Propuesta"><a href="#alcance">Alcance</a><a href="#implementacion">Plazos</a><a class="nav-price" href="#inversion">Presupuesto</a></nav>
+    </div>
+    <div class="progress" aria-hidden="true"></div>
+  </header>
+  <main id="contenido">
+    <section class="hero" id="inicio" aria-labelledby="titulo">
+      <img class="hero-image" src="./portada-liga.webp" alt="" fetchpriority="high" width="1536" height="1024">
+      <div class="wrap hero-copy">
+        <p class="kicker">Propuesta técnica y económica</p>
+        <h1 id="titulo">Portal<br>de clubes<span>.</span></h1>
+        <p class="hero-lead">Planteles, aptos médicos, partidos y comprobantes en un espacio privado para la Liga y sus clubes.</p>
+        <a class="hero-link" href="#inversion">Ver presupuesto <span aria-hidden="true">↓</span></a>
+      </div>
+    </section>
+    <section class="overview" aria-label="Propuesta en cifras">
+      <dl class="wrap figures">
+        <div><dt>Implementación integral</dt><dd>US$ 1.900</dd></div>
+        <div><dt>Plazo estimado</dt><dd>15 días hábiles</dd></div>
+        <div><dt>Accesos</dt><dd>Liga y managers</dd></div>
+      </dl>
+    </section>
+    <section id="alcance" class="wrap section">
+      <div class="section-intro reveal"><p class="kicker">Alcance</p><h2>Qué incluye el portal</h2><p>La web actual tendrá un botón hacia el portal, que funcionará en un dominio y alojamiento independientes. La Liga administra los accesos y cada manager trabaja en el espacio de su club.</p></div>
+      <div class="modules">
+        <article class="module reveal"><p class="module-type">Accesos</p><h3>Un espacio por club</h3><p>Ingreso privado con usuario y contraseña. La Liga crea y administra cuentas y consulta todos los clubes. Los managers acceden a su institución. La carga queda a cargo del manager y los jugadores no tienen cuenta.</p><p>Se incorporan los clubes del listado oficial y sus escudos editables. Cada espacio reúne Lista de Buena Fe, Partidos y Pagos.</p></article>
+        <article class="module reveal"><p class="module-type">Planteles</p><h3>Lista de Buena Fe</h3><p>El manager registra nombre y apellido, DNI y fecha de nacimiento, y adjunta un apto médico por jugador desde el celular o la computadora. Se admiten PDF, JPG y PNG.</p><p>La Liga puede abrir o descargar el apto y asignar los estados <strong>Pendiente, Habilitado o No habilitado</strong>. La habilitación requiere revisión manual.</p></article>
+        <article class="module reveal"><p class="module-type">Competencia</p><h3>Partidos y fixture</h3><p>La Liga administra el fixture oficial. Cada club ve sus encuentros con número de fecha, fecha calendario, local, visitante, marcador y hoja de partido.</p><p>El club local carga los puntos de ambos equipos y la Liga puede corregir el resultado. Ambos clubes pueden adjuntar su hoja en PDF, JPG o PNG. La Liga puede abrirla o descargarla. En celular, los encuentros se presentan como fichas.</p></article>
+        <article class="module reveal"><p class="module-type">Tesorería</p><h3>Comprobantes de pago</h3><p>Se registra un comprobante de inscripción inicial por club y temporada, más los comprobantes de incorporaciones durante el año.</p><p>La Liga consulta, descarga y verifica manualmente los comprobantes. El módulo cubre la gestión documental de pagos. Las transferencias, la liquidación de aranceles y la conciliación bancaria se gestionan por fuera del portal.</p></article>
+        <article class="module reveal"><p class="module-type">Operación</p><h3>Pendientes e historial</h3><p>Los indicadores del resumen abren las listas filtradas de habilitaciones, comprobantes y resultados pendientes. La Liga puede definir la temporada activa y consultar las anteriores.</p><p>El historial registra quién modificó una habilitación, un resultado o una verificación, con fecha, hora y valores antes y después.</p></article>
+        <article class="module reveal"><p class="module-type">Puesta en marcha</p><h3>Archivos privados y respaldo</h3><p>Los aptos, las hojas de partido y los comprobantes quedan vinculados al registro correspondiente. Su acceso requiere sesión y permisos.</p><p>La puesta en marcha incluye pruebas por perfil, exportación y restauración de respaldo, configuración del alojamiento definitivo, capacitación y documentación para una futura migración.</p></article>
+      </div>
+    </section>
+    <section id="implementacion" class="delivery">
+      <div class="wrap section">
+        <div class="section-intro reveal"><p class="kicker">Implementación</p><h2>De la validación<br>al lanzamiento.</h2><p>Ya existe una versión de demostración. El cronograma cubre la validación con la Liga y la preparación del entorno definitivo.</p></div>
+        <ol class="timeline">
+          <li class="reveal"><span>Días hábiles 1–4</span><h3>Validación con la Liga</h3><p>Confirmar clubes, cuentas, temporada, reglas de carga y condiciones del alojamiento.</p></li>
+          <li class="reveal"><span>Días hábiles 5–10</span><h3>Configuración y pruebas</h3><p>Revisar los recorridos de Liga y manager, los permisos, los adjuntos y la restauración del respaldo.</p></li>
+          <li class="reveal"><span>Días hábiles 11–15</span><h3>Publicación y entrega</h3><p>Configurar dominio y HTTPS, colocar el acceso en la web actual, capacitar a la Liga y entregar documentación.</p></li>
+        </ol>
+        <p class="delivery-note">El plazo se cuenta desde la aprobación y la disponibilidad de los accesos al dominio, al alojamiento elegido y a la web actual para incorporar el botón.</p>
+      </div>
+    </section>
+    <section id="inversion" class="wrap section">
+      <div class="section-intro reveal"><p class="kicker">Presupuesto</p><h2>Inversión y condiciones</h2><p>Valores expresados en dólares estadounidenses. Propuesta del <time datetime="2026-12-01">1 de diciembre de 2026</time>, válida hasta el <time datetime="2026-12-16">16 de diciembre de 2026</time>.</p></div>
+      <div class="pricing-grid">
+        <div class="breakdown reveal">
+          <table><caption>Implementación por módulo</caption><thead><tr><th scope="col">Módulo</th><th scope="col">Importe</th></tr></thead><tbody>
+            <tr><th scope="row">Acceso privado, clubes y roles</th><td>US$ 350</td></tr>
+            <tr><th scope="row">Lista de Buena Fe, aptos y habilitación</th><td>US$ 500</td></tr>
+            <tr><th scope="row">Fixture, resultados y hojas de partido</th><td>US$ 450</td></tr>
+            <tr><th scope="row">Comprobantes de pago</th><td>US$ 250</td></tr>
+            <tr><th scope="row">Pendientes, historial, temporadas y puesta en marcha</th><td>US$ 350</td></tr>
+          </tbody><tfoot><tr><th scope="row">Total de implementación</th><td>US$ 1.900</td></tr></tfoot></table>
+        </div>
+        <aside class="terms reveal" aria-label="Condiciones comerciales">
+          <h3>Forma de pago</h3>
+          <dl class="installments"><div><dt>40% al aprobar</dt><dd>US$ 760</dd></div><div><dt>40% al validar el portal</dt><dd>US$ 760</dd></div><div><dt>20% con la entrega</dt><dd>US$ 380</dd></div></dl>
+          <h3>Costos recurrentes</h3>
+          <p><strong>Mantenimiento opcional · US$ 95/mes.</strong> Seguimiento de respaldos, actualizaciones técnicas y hasta una hora mensual de soporte operativo.</p>
+          <p><strong>Alojamiento y almacenamiento · previsión de US$ 15–35/mes.</strong> Se contratan por separado y se confirman según proveedor y volumen. El dominio se cotiza aparte según la extensión elegida.</p>
+          <p class="terms-note">Los impuestos aplicables se confirman al momento de facturar.</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><div class="wrap"><span>Estudio Ideamos</span><span>Propuesta para Liga de Rugby Social</span><a href="#inicio">Volver arriba</a></div></footer>
+</body>
+</html>
