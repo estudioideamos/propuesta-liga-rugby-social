@@ -8,14 +8,28 @@
   <meta name="description" content="Propuesta técnica y económica para el Portal de Clubes de la Liga de Rugby Social.">
   <title>Propuesta · Portal de clubes | Liga de Rugby Social</title>
   <link rel="icon" href="./logo-lrs.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./styles.css?v=5">
+  <link rel="stylesheet" href="./styles.css?v=7">
   <script type="module" src="./app.js"></script>
 </head>
 <body>
   <div class="editorial-loader" aria-hidden="true">
+    <svg class="loader-field" viewBox="0 0 1000 620" fill="none" aria-hidden="true" focusable="false">
+      <defs>
+        <linearGradient id="loader-lines" x1="500" y1="0" x2="500" y2="580" gradientUnits="userSpaceOnUse"><stop stop-color="#5a87ff" stop-opacity="0"/><stop offset=".55" stop-color="#64a0fc" stop-opacity=".38"/><stop offset="1" stop-color="#9bdcff" stop-opacity=".85"/></linearGradient>
+      </defs>
+      <g stroke="url(#loader-lines)" vector-effect="non-scaling-stroke">
+        <path d="M381 130h238l318 487H63l318-487Zm39 0L225 617m235-487-94 487m134-487v487m40-487 94 487m-54-487 195 487"/>
+        <path d="M361 160h278M337 197h326M304 247h392M260 315h480M205 400h590M133 510h734"/>
+        <path d="M544 160 657 510M456 160 343 510" stroke-dasharray="6 9"/>
+        <ellipse cx="500" cy="351" rx="104" ry="34"/>
+      </g>
+      <path class="loader-run" pathLength="1" d="M196 510c104-56 147-15 232-37s110-89 187-103 93-36 125-55" stroke="#9be4ff" stroke-width="2" stroke-linecap="round"/>
+      <g fill="#b1e6ff"><circle cx="196" cy="510" r="3"/><circle cx="428" cy="473" r="3"/><circle cx="615" cy="370" r="3"/><circle cx="740" cy="315" r="3"/></g>
+    </svg>
+    <div class="loader-scan"></div>
     <div class="editorial-loader-inner">
       <img src="./logo-lrs.svg" alt="" width="62" height="62">
-      <div class="loader-title">Portal de clubes<span>.</span></div>
+      <div class="loader-title"><span class="loader-word">Portal</span><span class="loader-word">de clubes<span class="loader-dot">.</span></span></div>
       <div class="loader-track"><span></span></div>
     </div>
   </div>
